@@ -5,21 +5,21 @@
 class Agentctl < Formula
   desc "Multi-agent control plane CLI"
   homepage "https://github.com/liangquanzhou/agentctl"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/liangquanzhou/agentctl/releases/download/v0.6.0/agentctl_0.6.0_darwin_amd64.tar.gz"
-      sha256 "6b9405f3588bee2eba89ee481438946e4fef70e128cfb391dd7885bee69d1851"
+      url "https://github.com/liangquanzhou/agentctl/releases/download/v0.7.0/agentctl_0.7.0_darwin_amd64.tar.gz"
+      sha256 "cfc45120fed501e46afb447d1d46322e73ba5409a6707d4e69a635493b711baa"
 
       define_method(:install) do
         bin.install "agentctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/liangquanzhou/agentctl/releases/download/v0.6.0/agentctl_0.6.0_darwin_arm64.tar.gz"
-      sha256 "e1311f82995bd9e12785a4435bfe7b188e1b4c191a314c557e1356b888858d44"
+      url "https://github.com/liangquanzhou/agentctl/releases/download/v0.7.0/agentctl_0.7.0_darwin_arm64.tar.gz"
+      sha256 "035018819ac05e8547ea1ad144c70fea481495a1fcf141570e38610583707753"
 
       define_method(:install) do
         bin.install "agentctl"
@@ -29,15 +29,15 @@ class Agentctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/liangquanzhou/agentctl/releases/download/v0.6.0/agentctl_0.6.0_linux_amd64.tar.gz"
-      sha256 "0dd0f0f7fb0b3d86235f86adf2226d403c65c018e2e2da1ac67998661411f356"
+      url "https://github.com/liangquanzhou/agentctl/releases/download/v0.7.0/agentctl_0.7.0_linux_amd64.tar.gz"
+      sha256 "9767a44a7157ba7f005cdb14f9564967188d6ace725ef2e706582c735fe813b6"
       define_method(:install) do
         bin.install "agentctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/liangquanzhou/agentctl/releases/download/v0.6.0/agentctl_0.6.0_linux_arm64.tar.gz"
-      sha256 "dff42664f66d74fbc063afe31fffa8b5a7f6a4a099bb0251835118003b723c31"
+      url "https://github.com/liangquanzhou/agentctl/releases/download/v0.7.0/agentctl_0.7.0_linux_arm64.tar.gz"
+      sha256 "4f4b5bac29d20a7f28b5877817c55a8cb20695cbd38b86e0969890282afb7ce3"
       define_method(:install) do
         bin.install "agentctl"
       end
